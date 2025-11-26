@@ -1,0 +1,178 @@
+@page "/kontakt"
+
+<PageTitle>Kontakt - Stärkenkarten</PageTitle>
+
+<div class="contact-container">
+    <div class="contact-content">
+        <div class="contact-header">
+            <h1 class="contact-title">Kontakt</h1>
+            <p class="contact-intro">Nehmen Sie Kontakt mit uns auf</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="info-section">
+                    <h2 class="info-title">🌟 Neue Stärkenkarten für die Berufsberatung</h2>
+                    <p class="info-subtitle">Ein Hilfsmittel zur erfolgreichen Berufsfindung! 🌟</p>
+                    
+                    <div class="info-text">
+                        <p>
+                            Wir stellen vor: <strong>Die Stärkenkarten für Jugendliche</strong> – ein praxisorientiertes Arbeitsmittel, 
+                            das Jugendlichen hilft, ihre berufsrelevanten Stärken zu erkennen und gezielt auf die Berufswahl zu reflektieren. 
+                            Die Karten wurden aus der Praxis von den Berufsberatern <strong>Gerold Lacher</strong> und <strong>Matthias Reist</strong> entwickelt. 
+                            Sie bieten eine wertvolle Unterstützung bei der Berufsfindung.
+                        </p>
+                    </div>
+
+                    <div class="features-list">
+                        <h3 class="features-title">Was bieten die Stärkenkarten?</h3>
+                        
+                        <div class="feature-box">
+                            <div class="feature-icon">🔹</div>
+                            <div class="feature-content">
+                                <h4 class="feature-heading">Selbsteinschätzung & Reflexion</h4>
+                                <p class="feature-description">
+                                    Jugendliche reflektieren ihre Stärken an konkreten Beispielen.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="feature-box">
+                            <div class="feature-icon">🔹</div>
+                            <div class="feature-content">
+                                <h4 class="feature-heading">Fremdeinschätzung</h4>
+                                <p class="feature-description">
+                                    Eltern und Begleitpersonen können die Stärken bewerten und das Selbst- 
+                                    und Fremdbild abgleichen.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="feature-box">
+                            <div class="feature-icon">🔹</div>
+                            <div class="feature-content">
+                                <h4 class="feature-heading">Vorbereitung auf Vorstellungsgespräche</h4>
+                                <p class="feature-description">
+                                    Mit der gezielten Auswahl der wichtigsten Stärken und Schwächen und 
+                                    den dazugehörigen Beispielen sind Jugendliche bestens auf Bewerbungsgespräche vorbereitet.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form class="contact-form" @onsubmit="HandleSubmit" @onsubmit:preventDefault="true">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name *</label>
+                        <input type="text" 
+                               id="name" 
+                               @bind="formData.Name" 
+                               class="form-input" 
+                               required 
+                               placeholder="Ihr Name" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">E-Mail *</label>
+                        <input type="email" 
+                               id="email" 
+                               @bind="formData.Email" 
+                               class="form-input" 
+                               required 
+                               placeholder="ihre.email@beispiel.de" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Betreff *</label>
+                        <input type="text" 
+                               id="subject" 
+                               @bind="formData.Subject" 
+                               class="form-input" 
+                               required 
+                               placeholder="Betreff" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Nachricht *</label>
+                        <textarea id="message" 
+                                  @bind="formData.Message" 
+                                  class="form-textarea" 
+                                  required 
+                                  rows="6" 
+                                  placeholder="Ihre Nachricht..."></textarea>
+                    </div>
+
+                    @if (!string.IsNullOrEmpty(statusMessage))
+                    {
+                        <div class="form-status @(isSuccess ? "success" : "error")">
+                            @statusMessage
+                        </div>
+                    }
+
+                    <button type="submit" class="submit-button" disabled="@isSubmitting">
+                        @if (isSubmitting)
+                        {
+                            <span>Sende...</span>
+                        }
+                        else
+                        {
+                            <span>Nachricht senden</span>
+                        }
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="back-link-wrapper">
+            <NavLink href="" Match="NavLinkMatch.All" class="back-link">
+                ← Zurück zur Startseite
+            </NavLink>
+        </div>
+    </div>
+</div>
+
+@code {
+    private ContactFormData formData = new();
+    private string statusMessage = string.Empty;
+    private bool isSubmitting = false;
+    private bool isSuccess = false;
+
+    private async Task HandleSubmit()
+    {
+        isSubmitting = true;
+        statusMessage = string.Empty;
+
+        try
+        {
+            // Hier würde normalerweise die Formular-Daten an einen Server gesendet werden
+            // Für jetzt simulieren wir einen erfolgreichen Versand
+            await Task.Delay(1000);
+
+            statusMessage = "Vielen Dank für Ihre Nachricht! Wir werden uns bald bei Ihnen melden.";
+            isSuccess = true;
+
+            // Formular zurücksetzen
+            formData = new ContactFormData();
+        }
+        catch
+        {
+            statusMessage = "Es ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut.";
+            isSuccess = false;
+        }
+        finally
+        {
+            isSubmitting = false;
+        }
+    }
+
+    private class ContactFormData
+    {
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string Subject { get; set; } = string.Empty;
+        public string Message { get; set; } = string.Empty;
+    }
+}
+

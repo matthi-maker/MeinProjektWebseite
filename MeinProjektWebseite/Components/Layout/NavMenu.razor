@@ -1,36 +1,81 @@
-﻿<div class="top-row ps-3 navbar navbar-dark">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="">MeinProjektWebseite</a>
-    </div>
+﻿@rendermode InteractiveServer
+
+<div class="navbar-container">
+    <button class="hamburger-menu @(isMenuOpen ? "active" : "")" 
+            @onclick="ToggleMenu" 
+            type="button" 
+            aria-label="Menü öffnen">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+    </button>
 </div>
 
-<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
-
-<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
-    <nav class="nav flex-column">
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
-                <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Home
-            </NavLink>
+<div class="nav-overlay @(isMenuOpen ? "overlay-open" : "")" 
+     @onclick="CloseMenu" 
+     style="@(isMenuOpen ? "display: block;" : "display: none;")">
+    <nav class="nav-menu @(isMenuOpen ? "nav-menu-open" : "")" 
+         @onclick:stopPropagation="true">
+        <div class="nav-menu-header">
+            <button class="nav-close-btn" 
+                    @onclick="CloseMenu" 
+                    type="button" 
+                    aria-label="Menü schließen">
+                <span></span>
+                <span></span>
+            </button>
         </div>
-
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="counter">
-                <span class="bi bi-plus-square-fill-nav-menu" aria-hidden="true"></span> Counter
-            </NavLink>
-        </div>
-
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="weather">
-                <span class="bi bi-list-nested-nav-menu" aria-hidden="true"></span> Weather
-            </NavLink>
-        </div>
-
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="MeineSeite">
-                 <span class="bi bi-list-nested-nav-menu" aria-hidden="true"></span> Matthias Reist
-            </NavLink>
-        </div>
+        <ul class="nav-menu-list">
+            <li class="nav-menu-item">
+                <NavLink class="nav-menu-link" href="" Match="NavLinkMatch.All" @onclick="CloseMenu">
+                    <span class="nav-link-text">Die Stärkenkarten</span>
+                    <span class="nav-link-arrow">→</span>
+                </NavLink>
+            </li>
+            <li class="nav-menu-item">
+                <NavLink class="nav-menu-link" href="staerkenkarten" @onclick="CloseMenu">
+                    <span class="nav-link-text">Anwendung</span>
+                    <span class="nav-link-arrow">→</span>
+                </NavLink>
+            </li>
+            <li class="nav-menu-item">
+                <NavLink class="nav-menu-link" href="" Match="NavLinkMatch.All" @onclick="CloseMenu">
+                    <span class="nav-link-text">Für Coaches</span>
+                    <span class="nav-link-arrow">→</span>
+                </NavLink>
+            </li>
+            <li class="nav-menu-item">
+                <NavLink class="nav-menu-link" href="" Match="NavLinkMatch.All" @onclick="CloseMenu">
+                    <span class="nav-link-text">Shop</span>
+                    <span class="nav-link-arrow">→</span>
+                </NavLink>
+            </li>
+            <li class="nav-menu-item">
+                <NavLink class="nav-menu-link" href="uebermich" @onclick="CloseMenu">
+                    <span class="nav-link-text">Über mich</span>
+                    <span class="nav-link-arrow">→</span>
+                </NavLink>
+            </li>
+            <li class="nav-menu-item">
+                <NavLink class="nav-menu-link" href="kontakt" @onclick="CloseMenu">
+                    <span class="nav-link-text">Kontakt</span>
+                    <span class="nav-link-arrow">→</span>
+                </NavLink>
+            </li>
+        </ul>
     </nav>
 </div>
 
+@code {
+    private bool isMenuOpen = false;
+
+    private void ToggleMenu()
+    {
+        isMenuOpen = !isMenuOpen;
+    }
+
+    private void CloseMenu()
+    {
+        isMenuOpen = false;
+    }
+}

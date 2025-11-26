@@ -26,28 +26,12 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/Counter.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb3VudGVyLnJhem9y
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/Error.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/Home.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/MeineSeite.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xNZWluZVNlaXRlLnJhem9y
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/NotFound.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xOb3RGb3VuZC5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/Weather.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xXZWF0aGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Routes.razor]
@@ -69,3 +53,19 @@ build_metadata.AdditionalFiles.CssScope = b-x46yt01n8w
 [C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Layout/ReconnectModal.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUmVjb25uZWN0TW9kYWwucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-w3bzclri59
+
+[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-n46pswzd37
+
+[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/Kontakt.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xLb250YWt0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-t9ml4e26sm
+
+[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/Staerkenkarten.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xTdGFlcmtlbmthcnRlbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-y0ltfc6tap
+
+[C:/Temp/MeinProjektWebseite/MeinProjektWebseite/MeinProjektWebseite/Components/Pages/UeberMich.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVZWJlck1pY2gucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-9o3vnzrwu9

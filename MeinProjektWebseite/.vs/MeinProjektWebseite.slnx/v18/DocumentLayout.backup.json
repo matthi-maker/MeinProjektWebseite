@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|c:\\temp\\meinprojektwebseite\\meinprojektwebseite\\meinprojektwebseite\\components\\pages\\meineseite.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|solutionrelative:components\\pages\\meineseite.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{D42BDBE3-A372-DC2E-51E6-01B4F2A6FFB8}|MeinProjektWebseite.csproj|c:\\temp\\meinprojektwebseite\\meinprojektwebseite\\meinprojektwebseite\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D42BDBE3-A372-DC2E-51E6-01B4F2A6FFB8}|MeinProjektWebseite.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|c:\\temp\\meinprojektwebseite\\meinprojektwebseite\\meinprojektwebseite\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{D42BDBE3-A372-DC2E-51E6-01B4F2A6FFB8}|MeinProjektWebseite.csproj|c:\\temp\\meinprojektwebseite\\meinprojektwebseite\\meinprojektwebseite\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D42BDBE3-A372-DC2E-51E6-01B4F2A6FFB8}|MeinProjektWebseite.csproj|solutionrelative:wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,28 +26,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "NavMenu.razor",
               "DocumentMoniker": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Layout\\NavMenu.razor",
               "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
               "ToolTip": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Layout\\NavMenu.razor",
               "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAAAkAAAAAAAAAAADwvxcAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-26T18:25:20.888Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MeineSeite.razor",
-              "DocumentMoniker": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Pages\\MeineSeite.razor",
-              "RelativeDocumentMoniker": "Components\\Pages\\MeineSeite.razor",
-              "ToolTip": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Pages\\MeineSeite.razor*",
-              "RelativeToolTip": "Components\\Pages\\MeineSeite.razor*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-26T18:24:40.548Z",
+              "DocumentIndex": 1,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "wwwroot\\app.css",
+              "ToolTip": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\wwwroot\\app.css",
+              "RelativeToolTip": "wwwroot\\app.css",
+              "ViewState": "AgIAADEAAAAAAAAAAAAswDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-26T18:45:43.49Z",
               "EditorCaption": ""
             }
           ]

@@ -71,8 +71,6 @@ C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\ne
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\compressed\1wjm8imcte-{0}-13ja33weya-13ja33weya.gz
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\compressed\zxa1hkpipl-{0}-j8lzlu28q6-j8lzlu28q6.gz
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\compressed\mtnooxwp2p-{0}-u1n4jc5v46-u1n4jc5v46.gz
-C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\compressed\sanp8816nt-{0}-4n8oin1yf0-4n8oin1yf0.gz
-C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\compressed\f21rhtconm-{0}-4n8oin1yf0-4n8oin1yf0.gz
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\staticwebassets.build.json
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\staticwebassets.development.json
@@ -84,3 +82,10 @@ C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\ne
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\MeinProjektWebseite.pdb
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\MeinProjektWebseite.genruntimeconfig.cache
 C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\ref\MeinProjektWebseite.dll
+C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\MeinProjektWebseite.sourcelink.json
+C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\scopedcss\Components\Pages\Home.razor.rz.scp.css
+C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\scopedcss\Components\Pages\Staerkenkarten.razor.rz.scp.css
+C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\scopedcss\Components\Pages\UeberMich.razor.rz.scp.css
+C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\scopedcss\Components\Pages\Kontakt.razor.rz.scp.css
+C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\compressed\sanp8816nt-{0}-k8rchu50qv-k8rchu50qv.gz
+C:\Temp\MeinProjektWebseite\MeinProjektWebseite\MeinProjektWebseite\obj\Debug\net10.0\compressed\f21rhtconm-{0}-k8rchu50qv-k8rchu50qv.gz
