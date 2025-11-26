@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|c:\\temp\\meinprojektwebseite\\meinprojektwebseite\\meinprojektwebseite\\components\\pages\\meineseite.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|solutionrelative:components\\pages\\meineseite.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|c:\\temp\\meinprojektwebseite\\meinprojektwebseite\\meinprojektwebseite\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B0A0B90-D4E9-4F50-9653-463D03FA35BA}|MeinProjektWebseite.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:25:20.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MeineSeite.razor",
+              "DocumentMoniker": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Pages\\MeineSeite.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\MeineSeite.razor",
+              "ToolTip": "C:\\Temp\\MeinProjektWebseite\\MeinProjektWebseite\\MeinProjektWebseite\\Components\\Pages\\MeineSeite.razor*",
+              "RelativeToolTip": "Components\\Pages\\MeineSeite.razor*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:24:40.548Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
